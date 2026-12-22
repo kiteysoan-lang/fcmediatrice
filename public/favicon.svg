@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <circle cx="256" cy="256" r="238" fill="#29C7D8" stroke="#D4A238" stroke-width="18"/>
+  <circle cx="256" cy="256" r="218" fill="none" stroke="#4CC948" stroke-width="8"/>
+  <path d="M92 156h328v84H92z" fill="#0B0D10"/>
+  <text x="256" y="216" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="56" font-weight="900">FCM</text>
+  <path d="M256 238l110 70-42 116H188l-42-116z" fill="#fff" stroke="#0F2747" stroke-width="10"/>
+  <path d="M256 270l76 48-29 80H209l-29-80z" fill="#29C7D8"/>
+  <text x="256" y="364" text-anchor="middle" fill="#0F2747" font-family="Arial,sans-serif" font-size="44" font-weight="900">2024</text>
+</svg>

@@ -1,0 +1,8 @@
+name = "fc-mediatrice"
+compatibility_date = "2026-12-22"
+pages_build_output_dir = "dist"
+
+[vars]
+PUBLIC_SITE_URL = "https://fc-mediatrice.pages.dev"
+
+# Secrets à définir avec: wrangler pages secret put DATABASE_URL
